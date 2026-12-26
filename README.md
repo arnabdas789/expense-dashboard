@@ -1,11 +1,7 @@
-# Expense Dashboard
+# expense-dashboard
 
-Track income and expenses with a simple dashboard.
+🚀 **Live Demo:** https://arnabdas789.github.io/expense-dashboard/
 
-**Developer:** Arnab Das
+![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/expense-dashboard/)
 
-## Run locally
-Open `index.html` in your browser.
-
-## Live Demo
-https://arnabdas789.github.io/expense-dashboard/
+expense-dashboard built with HTML, CSS and JavaScript by Arnab Das.
